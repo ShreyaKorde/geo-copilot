@@ -15,19 +15,6 @@ Ask spatial questions about Wardha, Maharashtra in plain language.
  answer + SQL + metrics + map features
 ```
 
-## Quickstart (Python 3.10–3.13, Node 18+)
-
-First copy `backend/.env.example` to `backend/.env` and set `GEMINI_API_KEY`. Then:
-
-```bash
-# 1. Install and seed
-cd backend && python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt && python seed_data.py
-# 2. API (same terminal)
-uvicorn main:app --port 8000
-# 3. UI (new terminal, from geo-copilot/)
-cd frontend && npm install && npm run dev
-```
-
 Windows PowerShell: activate with `.venv\Scripts\Activate.ps1` and run the commands one per line.
 Evaluate with the API running: `python eval.py`.
 
