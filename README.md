@@ -33,3 +33,8 @@ The first seed needs internet to download the DuckDB spatial extension.
 - **Mean NDVI is the seeded baseline, not a satellite measurement.** Real NDVI means reading bands B04 and B08 of the scene and clipping to each polygon.
 - Vegetation and water percentages describe the whole Sentinel-2 scene, not your area.
 - "Flood-prone" means within 500 m of a river. It is not a hazard model.
+
+<img width="1912" height="900" alt="Screenshot 2026-12-23 132652" src="https://github.com/user-attachments/assets/1c4ad8b5-07e4-4a68-8552-767ccfa6db96" />
+
+<img width="1207" height="601" alt="Screenshot 2026-12-23 132336" src="https://github.com/user-attachments/assets/1a023fae-34d3-4164-9191-7faf1f13c367" />
+
